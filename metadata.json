@@ -1,0 +1,5 @@
+{
+  "name": "Kisan Adhikar - Farmers Rights Portal",
+  "description": "A comprehensive platform for farmers to understand their rights, access government schemes, file grievances, and get legal assistance.",
+  "requestFramePermissions": ["geolocation"]
+}
